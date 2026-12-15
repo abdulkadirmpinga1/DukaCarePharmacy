@@ -1,0 +1,4 @@
+data/
+database/bin/
+database/obj/
+dukacare-import.sql

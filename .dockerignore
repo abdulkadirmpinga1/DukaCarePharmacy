@@ -1,0 +1,7 @@
+.git
+.gitignore
+data/
+database/bin/
+database/obj/
+dukacare-import.sql
+*.log
